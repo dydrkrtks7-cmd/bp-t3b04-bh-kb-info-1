@@ -163,7 +163,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
-:where(article, .content) :where(img[width][height]) { max-width:100%; height:auto; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>  <meta property="og:type" content="website">
   <meta property="og:image" content="https://mapo-song-room.namanavi.com/assets/interior__hero__t1-test__1344x768__ae91246b5126fe47.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -175,7 +175,7 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
       <nav><a href="index.html">HOME</a> | <a href="sitemap.xml">SITEMAP</a></nav>
     </header>
     <main>
-      <h1>아날로그 문화 기록과 지역 정보 아카이브를 함께 다루는 이유</h1>
+      <div data-bpaas-demoted-h1="1">아날로그 문화 기록과 지역 정보 아카이브를 함께 다루는 이유</div>
       <div class="content">
         <p>평소에는 오래된 인쇄 매체, 간판 활자, 아날로그 영상 기기의 데이터 구조를 파고드는 작업실에 머물지만, 온라인 색인과 지역 상권 문서화 역시 같은 기록 체계의 연장선으로 봅니다. 방화동 일대의 노래방 상권 정보나 생활 편의 동선을 정리할 때도 특정 업소의 대리 예약 창구 역할을 하려는 것이 아니라, 실제로 현장을 비교하려는 이용자가 현혹되지 않도록 규격, 이용 조건, 실제 확인 포인트를 건조하게 분류해 두기 위함입니다.</p>
         <p>자동 생성된 홍보 문구나 과장된 설명 대신, 개별 글마다 왜 그런 관찰이 나왔는지, 그리고 검색 유입용 페이지와 실제 생활 정보의 간극이 어디서 생기는지를 기록물로서 남깁니다. 아래 글 목록은 그 과정에서 누적된 개별 분석과 현장 메모들입니다.</p>
@@ -217,12 +217,21 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
       
     <article class="recent-post-card" style="background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 4px 20px rgba(0,0,0,0.04);border:1px solid #edf2f7;transition:transform 0.3s ease,box-shadow 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 12px 24px rgba(0,0,0,0.08)'" onmouseout="this.style.transform='none';this.style.boxShadow='0 4px 20px rgba(0,0,0,0.04)'">
+<!-- bpaas-angle-batch-c1:start -->
+<section data-bpaas-angle="방화 노래방 지역 상권 정보를 독립 기록으로 읽는 법">
+<h1>방화 노래방 지역 상권 정보를 독립 기록으로 읽는 법</h1>
+<h2>방화 노래방 지역 상권 정보는 독립적인 기록으로 어떻게 읽으면 좋나요?</h2>
+<p>방화 노래방 지역 상권 정보는 누가 어떤 기준으로 정리했는지를 알면 광고성 표현과 사실 정보를 나눠 읽을 수 있습니다. 기록의 기준이 분명할수록 내 일정과 비교할 항목도 또렷해집니다.</p>
+<p>확인 기준: 정리 기준 먼저 확인 · 광고성 표현과 사실 분리 · 내 일정과 비교 항목 추리기. 이 페이지는 t3-방화-노래방 클러스터 중에서도 방화 노래방 지역 상권 정보를 독립 기록으로 읽는 법 각도만 다룹니다. 다음 단계로 <a href="https://hwagogshirts.com/faq.html">화곡 셔츠룸 예약·이용 자주 묻는 질문에서 무엇을 먼저 확인하나요?</a>에서 다음 조건을 확정하세요. <a href="/posts/gemini-coverage-20260719-0397.html">관련 글 보기</a>에서 같은 각도의 글을 이어 볼 수 있습니다.</p>
+</section>
+<!-- bpaas-angle-batch-c1:end -->
+
      <div>
        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;color:#718096">
          <span> GUIDE</span>
          <time datetime="2026-06-10">2026-06-10</time>
        </div>
-       <h4 style="font-size:1.1rem;font-weight:700;color:#1a202c;margin-bottom:8px;line-height:1.4">노래방 해결 방법 총정리 — 전문가가 알려주는 5가지 팁</h4>
+       <h4 style="font-size:1.1rem;font-weight:700;color:#1a202c;margin-bottom:8px;line-height:1.4">게시 횟수와 실제 수집·색인·검색 성과를 구분해 확인하는 법</h4>
         
 </article>
     
